@@ -1,0 +1,44 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "publisher": "Penguin Random House",
+      "publishedDate": "2018",
+      "email": "contact@penguinrandomhouse.com",
+      "age": "25",
+      "description": "A practical guide on how small habits can lead to remarkable personal growth and long-term success."
+    },
+    {
+      "id": "2",
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "publisher": "HarperCollins",
+      "publishedDate": "1988",
+      "email": "info@harpercollins.com",
+      "age": 30,
+      "description": "A philosophical story about following your dreams and listening to your heart."
+    },
+    {
+      "id": "3",
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "publisher": "Prentice Hall",
+      "publishedDate": "2008",
+      "email": "support@pearson.com",
+      "age": 40,
+      "description": "A handbook of agile software craftsmanship that teaches how to write clean, maintainable code."
+    },
+    {
+      "id": "769c",
+      "title": "Think Like a Monk",
+      "author": "Jay Shetty",
+      "publisher": "Simon & Schuster",
+      "publishedDate": "2020",
+      "email": "help@simonandschuster.com",
+      "age": "20",
+      "description": "Insights on how to apply monk wisdom to reduce stress and improve focus and happiness in daily life."
+    }
+  ]
+}
